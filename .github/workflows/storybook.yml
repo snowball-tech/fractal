@@ -28,6 +28,10 @@ jobs:
       - uses: actions/checkout@v5
         with:
           fetch-depth: 0
+          # On pull requests, check out the branch head instead of GitHub's
+          # temporary merge commit, so Chromatic finds the builds accepted on
+          # earlier commits of the branch and keeps them as baselines.
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
 
       - if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'renovate/')
         name: Do not update Chromatic on Renovate PRs
