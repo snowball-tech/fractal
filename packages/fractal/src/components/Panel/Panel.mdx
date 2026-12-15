@@ -1,0 +1,46 @@
+import {
+  ArgTypes,
+  Controls,
+  Description,
+  Meta,
+  Primary,
+  Stories,
+  Subtitle,
+  Title,
+} from '@storybook/addon-docs/blocks'
+
+import * as PanelStories from './Panel.stories'
+
+<Meta of={PanelStories} />
+
+<Title />
+
+<Subtitle />
+
+<Description />
+
+---
+
+## Panel or Dialog?
+
+- Use a `Panel` for a side task over the page, that the member can leave and
+  come back to: filters, the details of an item, a glossary.
+- Use a `Dialog` for a focused decision that must be taken before going on.
+
+On mobile, the panel takes the whole screen. From the `sm` breakpoint, it is
+480px wide and pinned to the right.
+
+## Props
+
+On top of all the props, attributes and event handler you can set on a
+`<div />` element, the component accepts the following props:
+
+<ArgTypes />
+
+<Stories includePrimary={false} title="Panels" />
+
+## Playground
+
+<Primary />
+
+<Controls />
