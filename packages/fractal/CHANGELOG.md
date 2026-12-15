@@ -1,3 +1,7 @@
+# @snowball-tech/fractal [27.3.0](https://github.com/snowball-tech/fractal/compare/@snowball-tech/fractal@27.2.8...@snowball-tech/fractal@27.3.0) (2026-12-15)
+
+- **fractal:** add Panel component ([#421](https://github.com/snowball-tech/fractal/issues/421)) ([2cdea36](https://github.com/snowball-tech/fractal/commit/2cdea36fa4e301852833984da31ab9869e003c84))
+
 ## @snowball-tech/fractal [27.2.8](https://github.com/snowball-tech/fractal/compare/@snowball-tech/fractal@27.2.7...@snowball-tech/fractal@27.2.8) (2026-11-15)
 
 ## @snowball-tech/fractal [27.2.7](https://github.com/snowball-tech/fractal/compare/@snowball-tech/fractal@27.2.6...@snowball-tech/fractal@27.2.7) (2026-11-13)
