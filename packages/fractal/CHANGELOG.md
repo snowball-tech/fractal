@@ -1,3 +1,9 @@
+## @snowball-tech/fractal [27.3.2](https://github.com/snowball-tech/fractal/compare/@snowball-tech/fractal@27.3.1...@snowball-tech/fractal@27.3.2) (2026-12-29)
+
+### Dependencies
+
+- **@snowball-tech/design-tokens:** upgraded to 17.3.4
+
 ## @snowball-tech/fractal [27.3.1](https://github.com/snowball-tech/fractal/compare/@snowball-tech/fractal@27.3.0...@snowball-tech/fractal@27.3.1) (2026-12-29)
 
 ### Dependencies
