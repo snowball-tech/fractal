@@ -19,6 +19,9 @@ const commonConfig: UserConfig = {
       '@react-hookz/web',
       'lodash',
     ],
+    // Keep the `.js` extension on `lodash/fp/*` imports: without it, they can't be
+    // resolved by strict ESM consumers.
+    resolveDepSubpath: true,
   },
   dts: true,
   format: 'esm',
@@ -36,6 +39,8 @@ export default defineConfig([
     entry: [
       './src/components/**/!(*.stories).tsx',
       './src/components/**/!(*.stories).ts',
+      // Built from `./index.ts` below, both would write `dist/index.js`.
+      '!./src/components/index.ts',
     ],
   },
   {
