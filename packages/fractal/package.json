@@ -2,7 +2,8 @@
   "author": "Snowball Engineering Team <engineering@snowball.xyz> (https://github.com/orgs/snowball-tech)",
   "bugs": "https://github.com/snowball-tech/fractal/issues",
   "contributors": [
-    "Clément PRÉVOT <clement@snowball.xyz> (https://github.com/clementprevot)"
+    "Clément PRÉVOT <clement@snowball.xyz> (https://github.com/clementprevot)",
+    "Eden LOUIS <eden@snowball.xyz> (https://github.com/Ed-Ls)"
   ],
   "dependencies": {
     "@emoji-mart/data": "1.2.1",
