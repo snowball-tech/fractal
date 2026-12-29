@@ -1,3 +1,5 @@
+## @snowball-tech/fractal [27.3.3](https://github.com/snowball-tech/fractal/compare/@snowball-tech/fractal@27.3.2...@snowball-tech/fractal@27.3.3) (2026-12-29)
+
 ## @snowball-tech/fractal [27.3.2](https://github.com/snowball-tech/fractal/compare/@snowball-tech/fractal@27.3.1...@snowball-tech/fractal@27.3.2) (2026-12-29)
 
 ### Dependencies
