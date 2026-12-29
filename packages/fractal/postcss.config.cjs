@@ -17,9 +17,5 @@ module.exports = {
       },
       stage: 3,
     },
-
-    'postcss-flexbugs-fixes': {},
-
-    'postcss-logical': {},
   },
 }

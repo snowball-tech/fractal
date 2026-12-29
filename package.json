@@ -4,7 +4,8 @@
   "author": "Snowball Engineering Team <engineering@snowball.xyz> (https://github.com/orgs/snowball-tech)",
   "private": true,
   "contributors": [
-    "Clément PRÉVOT <clement@snowball.xyz> (https://github.com/clementprevot)"
+    "Clément PRÉVOT <clement@snowball.xyz> (https://github.com/clementprevot)",
+    "Eden LOUIS <eden@snowball.xyz> (https://github.com/Ed-Ls)"
   ],
   "license": "MIT",
   "keywords": [
@@ -69,14 +70,11 @@
     "setup-husky": "is-ci || yarn husky",
     "setup-from-vercel": "yarn setup-freezer && yarn workspaces foreach --all -p run setup-from-vercel",
     "types-check": "yarn workspaces foreach --all -p run types-check",
-    "update-deps": "yarn upgrade-interactive",
-    "update-references": "workspaces-to-typescript-project-references --includesRoot",
-    "restore-workspace-deps": "./scripts/restore-workspace-deps.sh"
+    "update-deps": "yarn upgrade-interactive"
   },
   "devDependencies": {
     "@lavamoat/allow-scripts": "4.0.0",
     "@lavamoat/preinstall-always-fail": "3.0.2",
-    "@monorepo-utils/workspaces-to-typescript-project-references": "2.11.0",
     "@qiwi/multi-semantic-release": "7.1.2",
     "@snowball-tech/prettier-config": "2.2.0",
     "@snowball-tech/semantic-release-config": "3.1.0",
@@ -108,12 +106,6 @@
       "vercel>@vercel/node>esbuild": false,
       "vercel>@vercel/node>ts-node>@swc/core": false,
       "vercel>esbuild": false
-    }
-  },
-  "overrides": {
-    "@emoji-mart/react": {
-      "react": "^19.0.0",
-      "react-dom": "^19.0.0"
     }
   }
 }
