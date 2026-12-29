@@ -1,3 +1,9 @@
+## @snowball-tech/fractal [27.3.1](https://github.com/snowball-tech/fractal/compare/@snowball-tech/fractal@27.3.0...@snowball-tech/fractal@27.3.1) (2026-12-29)
+
+### Dependencies
+
+- **@snowball-tech/design-tokens:** upgraded to 17.3.3
+
 # @snowball-tech/fractal [27.3.0](https://github.com/snowball-tech/fractal/compare/@snowball-tech/fractal@27.2.8...@snowball-tech/fractal@27.3.0) (2026-12-15)
 
 - **fractal:** add Panel component ([#421](https://github.com/snowball-tech/fractal/issues/421)) ([2cdea36](https://github.com/snowball-tech/fractal/commit/2cdea36fa4e301852833984da31ab9869e003c84))
