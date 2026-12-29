@@ -75,21 +75,21 @@
   },
   "devDependencies": {
     "@lavamoat/allow-scripts": "4.0.0",
-    "@lavamoat/preinstall-always-fail": "3.0.0",
+    "@lavamoat/preinstall-always-fail": "3.0.2",
     "@monorepo-utils/workspaces-to-typescript-project-references": "2.11.0",
     "@qiwi/multi-semantic-release": "7.1.2",
     "@snowball-tech/prettier-config": "2.2.0",
     "@snowball-tech/semantic-release-config": "3.1.0",
     "chromatic": "16.10.1",
     "depcheck": "1.4.7",
-    "eslint": "9.39.4",
+    "eslint": "9.39.5",
     "husky": "9.1.7",
     "is-ci": "4.1.0",
     "lint-staged": "16.4.0",
     "nodemon": "3.1.14",
-    "prettier": "3.8.3",
-    "semantic-release": "25.0.3",
-    "serve": "14.2.6"
+    "prettier": "3.10.3",
+    "semantic-release": "25.0.9",
+    "serve": "14.2.8"
   },
   "dependencies": {
     "@snowball-tech/eslint-snowball-config": "2.1.0",
