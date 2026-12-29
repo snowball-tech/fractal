@@ -65,5 +65,5 @@
     "update-deps": "yarn run -T update-deps"
   },
   "types": "dist/web/typescript/design-tokens.d.ts",
-  "version": "17.3.3"
+  "version": "17.3.4"
 }

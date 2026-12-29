@@ -1,3 +1,5 @@
+## @snowball-tech/design-tokens [17.3.4](https://github.com/snowball-tech/fractal/compare/@snowball-tech/design-tokens@17.3.3...@snowball-tech/design-tokens@17.3.4) (2026-12-29)
+
 ## @snowball-tech/design-tokens [17.3.3](https://github.com/snowball-tech/fractal/compare/@snowball-tech/design-tokens@17.3.2...@snowball-tech/design-tokens@17.3.3) (2026-12-29)
 
 ## @snowball-tech/design-tokens [17.3.2](https://github.com/snowball-tech/fractal/compare/@snowball-tech/design-tokens@17.3.1...@snowball-tech/design-tokens@17.3.2) (2026-09-09)
